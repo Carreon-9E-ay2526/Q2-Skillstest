@@ -1,0 +1,47 @@
+body {
+  background-image: url('OBMC.jpg'); 
+  background-size: 150%; 
+  background-repeat: no-repeat; 
+  background-position: center; 
+  background-attachment: fixed;
+  font-family:"Roboto Slab", serif;
+  font-optical-sizing: auto;
+  font-weight: 300;
+  font-style: normal;
+  height: 100%;
+
+}
+  
+.container {
+    background-color: rgba(240, 238, 238, 0.607); /* 50% transparent white */
+    display: flex;
+    justify-content: space-around; /* Distributes space between items */
+    gap: 20px; /* Adds space between the two panels */
+    padding: 20px;
+}
+
+
+.hero-image {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 50%;
+  border-radius: 50px;
+}
+
+p{
+    text-align: center;
+}
+h2{
+    text-align: center;
+}
+
+.flex-container {
+  display: flex;  
+  justify-content: center;
+}
+
+.small-button {
+  padding: 5px 10px;
+  font-size: 12px;
+}
